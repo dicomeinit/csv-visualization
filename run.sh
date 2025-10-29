@@ -2,9 +2,17 @@
 
 echo "🚀 Starting CSV Data Visualization Tool..."
 
-if ! python3 -c "import streamlit, requests" 2>/dev/null; then
+if [ ! -d "venv" ]; then
+    echo "📦 Creating virtual environment..."
+    python3 -m venv venv
+fi
+
+echo "🔧 Activating virtual environment..."
+source venv/bin/activate
+
+if ! python -c "import streamlit, requests" 2>/dev/null; then
     echo "📦 Installing dependencies..."
-    pip3 install -r requirements.txt
+    pip install -r requirements.txt
 fi
 
 echo "▶️ Starting application..."

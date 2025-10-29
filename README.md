@@ -18,6 +18,10 @@ A simple tool for visualizing CSV data as bar charts with Google Drive support.
 
 ### Manual setup
 ```bash
+python3 -m venv venv
+
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+
 pip install -r requirements.txt
 
 streamlit run app.py
