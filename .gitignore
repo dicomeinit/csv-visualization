@@ -133,7 +133,6 @@ ehthumbs.db
 Thumbs.db
 
 # Project specific
-*.csv
 *.xlsx
 *.xls
 *.json
